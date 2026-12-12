@@ -1,0 +1,42 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Models
+models/
+*.bin
+*.pt
+*.json
+*.safetensors
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local environment files
+.env
+**/.env
+
+# Generated frontend output
+Frontend/dist/
+
+# Generated sandbox output
+sandbox/results/*
+!sandbox/results/.gitkeep
+sandbox/reports/*
+!sandbox/reports/.gitkeep
+
+# User-provided or generated email attachments
+email_monitoring/extracted_attachments/*
+!email_monitoring/extracted_attachments/.gitkeep
+
+# Generated model uploads
+sandbox/uploads/*.gguf
+sandbox/uploads/*.bin
+
+*.yar
